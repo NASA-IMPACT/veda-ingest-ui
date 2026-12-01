@@ -45,7 +45,7 @@
     "@uiw/react-textarea-code-editor": "^3.1.0",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "antd": "5.29.1",
+    "antd": "6.7.2",
     "aws-amplify": "^6.20.0",
     "dayjs": "^1.11.21",
     "dotenv": "^17.4.2",
