@@ -48,7 +48,7 @@
     "antd": "5.29.1",
     "aws-amplify": "^6.20.0",
     "dayjs": "^1.11.21",
-    "dotenv": "^17.4.2",
+    "dotenv": "^18.0.10",
     "framer-motion": "^12.4.7",
     "json-schema": "^0.4.0",
     "leaflet": "^1.9.4",
