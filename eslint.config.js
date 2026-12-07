@@ -1,4 +1,3 @@
-import tseslint from "@typescript-eslint/eslint-plugin";
 import nextConfig from "eslint-config-next";
 import eslintConfigPrettier from "eslint-config-prettier";
 import playwright from "eslint-plugin-playwright";
@@ -27,13 +26,15 @@ export default [
   },
   ...nextConfig,
   {
-    plugins: {
-      "@typescript-eslint": tseslint,
-    },
+    files: ["**/*.ts", "**/*.tsx"],
     rules: {
       "@typescript-eslint/no-explicit-any": "warn",
       "@typescript-eslint/no-require-imports": "warn",
       "@typescript-eslint/triple-slash-reference": "warn",
+    },
+  },
+  {
+    rules: {
       "react-hooks/set-state-in-effect": "off",
       "react-hooks/refs": "off",
     },
