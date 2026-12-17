@@ -19,7 +19,7 @@ interface EnvConfig {
 
 const profiles: Record<AppEnv, EnvConfig> = {
   local: {
-    OWNER: 'nasa-impact',
+    OWNER: 'team-odsi',
     REPO: 'veda-ingest-ui-testing',
     TARGET_BRANCH: 'main',
     AWS_REGION: 'us-west-2',
@@ -42,7 +42,7 @@ const profiles: Record<AppEnv, EnvConfig> = {
     DATASET_FORM_SCHEMA_PROFILE: 'disasters',
   },
   veda: {
-    OWNER: 'nasa-impact',
+    OWNER: 'team-odsi',
     REPO: 'veda-data',
     TARGET_BRANCH: 'main',
     AWS_REGION: 'us-west-2',
@@ -53,7 +53,7 @@ const profiles: Record<AppEnv, EnvConfig> = {
     DATASET_FORM_SCHEMA_PROFILE: 'default',
   },
   eic: {
-    OWNER: 'nasa-impact',
+    OWNER: 'team-odsi',
     REPO: 'eic-data',
     TARGET_BRANCH: 'main',
     AWS_REGION: 'us-west-2',

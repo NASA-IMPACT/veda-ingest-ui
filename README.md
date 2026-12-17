@@ -1,6 +1,6 @@
 # VEDA Data Ingest
 
-This application is to allow users to create PRs in a data repo such as [veda-data](https://github.com/NASA-IMPACT/veda-data) to ingest data into the staging environment.
+This application is to allow users to create PRs in a data repo such as [veda-data](https://github.com/team-odsi/veda-data) to ingest data into the staging environment.
 
 ## Quick Start
 
@@ -39,7 +39,7 @@ Deployment guidance is split into focused docs:
 ## Feature Tour
 
 The latest Playwright test report is published after each merge to `main`. This provides screenshots and descriptions of features in the veda-ingest-ui.
-https://nasa-impact.github.io/veda-ingest-ui/
+https://team-odsi.github.io/veda-ingest-ui/
 
 ## Tech Stack
 

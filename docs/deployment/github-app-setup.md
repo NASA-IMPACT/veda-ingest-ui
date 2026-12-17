@@ -19,7 +19,7 @@ Set repository permissions to `Read and write` for:
 
 Webhooks are not required for this app flow.
 
-## If Destination Repo Is in NASA-IMPACT
+## If Destination Repo Is in team-odsi
 
 You can reuse the existing GitHub App model by installing the app with equivalent permissions on the new destination repo, then providing:
 
