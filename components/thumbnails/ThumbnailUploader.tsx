@@ -274,7 +274,7 @@ function ThumbnailUploader({
         <br />
         For guidance on thumbnail requirements and resizing images, refer to the{' '}
         <Link
-          href="https://github.com/NASA-IMPACT/veda-ui/blob/main/docs/content/frontmatter/media.md#media"
+          href="https://github.com/team-odsi/veda-ui/blob/main/docs/content/frontmatter/media.md#media"
           target="_blank"
         >
           veda-ui documentation

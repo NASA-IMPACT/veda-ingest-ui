@@ -2,13 +2,13 @@ export const githubResponse = [
   {
     // PR #1: Belongs to 'tenant1'
     pr: {
-      url: 'https://api.github.com/repos/NASA-IMPACT/veda-data/pulls/1',
+      url: 'https://api.github.com/repos/team-odsi/veda-data/pulls/1',
       id: 2242658313,
       node_id: 'PR_kwDOEu78RM6FrEAJ',
-      html_url: 'https://github.com/NASA-IMPACT/veda-data/pull/1',
-      diff_url: 'https://github.com/NASA-IMPACT/veda-data/pull/1.diff',
-      patch_url: 'https://github.com/NASA-IMPACT/veda-data/pull/1.patch',
-      issue_url: 'https://api.github.com/repos/NASA-IMPACT/veda-data/issues/1',
+      html_url: 'https://github.com/team-odsi/veda-data/pull/1',
+      diff_url: 'https://github.com/team-odsi/veda-data/pull/1.diff',
+      patch_url: 'https://github.com/team-odsi/veda-data/pull/1.patch',
+      issue_url: 'https://api.github.com/repos/team-odsi/veda-data/issues/1',
       number: 1,
       state: 'open',
       locked: false,
@@ -30,7 +30,7 @@ export const githubResponse = [
         ref: 'feat/seededingest1',
         sha: 'cd77775586e2d0369905cf0276a154f1f882f333',
         user: { login: 'testuser', id: 123456 },
-        repo: { full_name: 'NASA-IMPACT/veda-data' },
+        repo: { full_name: 'team-odsi/veda-data' },
       },
       base: { ref: 'main' },
       author_association: 'CONTRIBUTOR',
@@ -39,13 +39,13 @@ export const githubResponse = [
   },
   {
     pr: {
-      url: 'https://api.github.com/repos/NASA-IMPACT/veda-data/pulls/2',
+      url: 'https://api.github.com/repos/team-odsi/veda-data/pulls/2',
       id: 2240904598,
       node_id: 'PR_kwDOEu78RM6FkX2W',
-      html_url: 'https://github.com/NASA-IMPACT/veda-data/pull/2',
-      diff_url: 'https://github.com/NASA-IMPACT/veda-data/pull/2.diff',
-      patch_url: 'https://github.com/NASA-IMPACT/veda-data/pull/2.patch',
-      issue_url: 'https://api.github.com/repos/NASA-IMPACT/veda-data/issues/2',
+      html_url: 'https://github.com/team-odsi/veda-data/pull/2',
+      diff_url: 'https://github.com/team-odsi/veda-data/pull/2.diff',
+      patch_url: 'https://github.com/team-odsi/veda-data/pull/2.patch',
+      issue_url: 'https://api.github.com/repos/team-odsi/veda-data/issues/2',
       number: 2,
       state: 'open',
       locked: false,
@@ -67,7 +67,7 @@ export const githubResponse = [
         ref: 'feat/seededingest2',
         sha: '83e325b24fe5af99f42091609d2bc79655379d73',
         user: { login: 'testuser', id: 123456 },
-        repo: { full_name: 'NASA-IMPACT/veda-data' },
+        repo: { full_name: 'team-odsi/veda-data' },
       },
       base: { ref: 'main' },
       author_association: 'CONTRIBUTOR',
@@ -77,7 +77,7 @@ export const githubResponse = [
   {
     // PR #3: Public (no tenants specified)
     pr: {
-      url: 'https://api.github.com/repos/NASA-IMPACT/veda-data/pulls/3',
+      url: 'https://api.github.com/repos/team-odsi/veda-data/pulls/3',
       id: 2250000003,
       number: 3,
       state: 'open',
@@ -99,7 +99,7 @@ export const githubResponse = [
         ref: 'feat/public-landsat',
         sha: 'aaaabbbbccccddddeeeeffff1111222233334444',
         user: { login: 'testuser', id: 123456 },
-        repo: { full_name: 'NASA-IMPACT/veda-data' },
+        repo: { full_name: 'team-odsi/veda-data' },
       },
       base: { ref: 'main' },
       author_association: 'CONTRIBUTOR',
@@ -108,7 +108,7 @@ export const githubResponse = [
   },
   {
     pr: {
-      url: 'https://api.github.com/repos/NASA-IMPACT/veda-data/pulls/4',
+      url: 'https://api.github.com/repos/team-odsi/veda-data/pulls/4',
       id: 2250000004,
       number: 4,
       state: 'open',
@@ -130,7 +130,7 @@ export const githubResponse = [
         ref: 'feat/multi-tenant-sentinel',
         sha: '55556666777788889999aaaabbbbccccddddeeee',
         user: { login: 'testuser', id: 123456 },
-        repo: { full_name: 'NASA-IMPACT/veda-data' },
+        repo: { full_name: 'team-odsi/veda-data' },
       },
       base: { ref: 'main' },
       author_association: 'CONTRIBUTOR',

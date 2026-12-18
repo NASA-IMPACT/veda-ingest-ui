@@ -11,7 +11,7 @@ describe('config/env.ts', () => {
   it('defaults to local profile when NEXT_PUBLIC_APP_ENV is unset', async () => {
     vi.resetModules();
     const { cfg } = await import('@/config/env');
-    expect(cfg.OWNER).toBe('nasa-impact');
+    expect(cfg.OWNER).toBe('team-odsi');
     expect(cfg.REPO).toBe('veda-ingest-ui-testing');
     expect(cfg.TARGET_BRANCH).toBe('main');
     expect(cfg.AWS_REGION).toBe('us-west-2');

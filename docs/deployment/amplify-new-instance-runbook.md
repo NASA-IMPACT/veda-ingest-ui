@@ -10,7 +10,7 @@ This runbook documents how to deploy a new ingest-ui instance with AWS Amplify a
 
 You have two options for GitHub App auth, depending on destination repository ownership:
 
-1. Destination repo is in `NASA-IMPACT`:
+1. Destination repo is in `team-odsi`:
 
 - You can reuse the existing app permissions model (for example, `VEDA-Github-Actor`) by granting that app access to the new destination repository.
 - Reuse the corresponding `GITHUB_PRIVATE_KEY`, `APP_ID`, and a repository-specific `INSTALLATION_ID`.
